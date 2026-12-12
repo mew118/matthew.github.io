@@ -24,10 +24,10 @@ repository               : "mew118/mew118.github.io"
 author:
   # Biographic information
   avatar           : "matthew.jpg"
-  name             : "Matthew Teng"
+  name             : "Matthew Teng (マシュー テン)"
   pronouns         : # example: "she/her"  
   bio              : "PhD Candidate"
-  location         : "Japan"
+  location         : "Fukuoka,Japan"
   employer         : "Kyushu Institute of Technology"
   uri              : # URL
   email            : "matthewteng18@gmail.com" 
