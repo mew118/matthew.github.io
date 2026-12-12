@@ -35,15 +35,15 @@ I am a final-year PhD student at the **Kyushu Institute of Technology**, Japan. 
 * **Travel:**  
   I enjoy exploring different cultures and have visited **Malaysia**, **Japan**, **Korea**, **Spain**, **China**, **Thailand**, and the **Philippines**.
 
-* **Extra-curricular**
-  -Cheers Club : Foreign student society (President 2023 % 2024)
-  -Kyutech Festival (KITFES) 2023 - 2026 : Manage food stall selling multi-cultural cuisine (2024, 2025 & 2026 top sale award)
-  -Kyutech Foreign Student Association (KITFSA) - Representative 2023 to 2025
-  
-* **Volunteer:**  
-    *Fukuoka & Kitakyushu Catholic Church Youth 
-    *Kumamoto Diseaster Volunteer 2026
-    *Iizuka Yamakasa Member 2026
-    *Iizuka Foodbank Volunteer 2023
-    *Kaho Highschool English culture presentation 2023 & 2024
-    *Iizuka City Hall English and Japanese Speech contest MC and participant 2024
+- **Extra-curricular**
+  - Cheers Club: Foreign Student Society (President, 2023–2024)
+  - Kyutech Festival (KITFES), 2023–2026: Managed food stalls selling multicultural cuisine (Top Sales Award, 2024, 2025 & 2026)
+  - Kyutech Foreign Student Association (KITFSA): Representative (2023–2025)
+
+- **Volunteer**
+  - Fukuoka & Kitakyushu Catholic Church Youth
+  - Kumamoto Disaster Relief Volunteer (2026)
+  - Iizuka Yamakasa Member 2026
+  - Iizuka Foodbank Volunteer 2023
+  - Kaho Highschool English culture presentation 2023 & 2024
+  - Iizuka City Hall English and Japanese Speech contest MC and participant 2024
