@@ -41,9 +41,9 @@ I am a final-year PhD student at the **Kyushu Institute of Technology**, Japan. 
   -Kyutech Foreign Student Association (KITFSA) - Representative 2023 to 2025
   
 * **Volunteer:**  
-  -Fukuoka & Kitakyushu Catholic Church Youth 
-  -Kumamoto Diseaster Volunteer 2026
-  -Iizuka Yamakasa Member 2026
-  -Iizuka Foodbank Volunteer 2023
-  -Kaho Highschool English culture presentation 2023 & 2024
-  -Iizuka City Hall English and Japanese Speech contest MC and participant 2024
+    *Fukuoka & Kitakyushu Catholic Church Youth 
+    *Kumamoto Diseaster Volunteer 2026
+    *Iizuka Yamakasa Member 2026
+    *Iizuka Foodbank Volunteer 2023
+    *Kaho Highschool English culture presentation 2023 & 2024
+    *Iizuka City Hall English and Japanese Speech contest MC and participant 2024
