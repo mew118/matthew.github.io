@@ -9,56 +9,47 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
+* **Ph.D. Candidate**, Graduate School of Computer Science and Systems Engineering — *Kyushu Institute of Technology (Kyutech)*, Fukuoka, Japan
+  * Research Focus: Visual Speech Recognition (Automated Lip-Reading), Multimodal Deep Learning, Pose-Aware Feature Modulation, and LLM-Based Phoneme-to-Text Reconstruction
+* **M.Eng.**, Graduate School of Computer Science and Systems Engineering — *Kyushu Institute of Technology (Kyutech)*, Fukuoka, Japan
+  * Research Focus: Facial Micro- and Macro-Expression Spotting using Motion History Images (MHI)
+* **B.Eng. (Hons.) in Electronics Engineering (Robotics and Automation)** — *Multimedia University (MMU)*, Malaysia
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Research & Project Experience
+* **Doctoral Researcher — Visual Speech Recognition (VSR)**, *Kyushu Institute of Technology*
+  * Designed phoneme-centric two-stage VSR frameworks combining visual encoders (3D CNN, ResNet-18, Conformer) with geometric cues (ST-GCN lip landmarks, 3-DoF head-pose FiLM / dynamic FiLM modulation).
+  * Developed **PECT**, a two-phase curriculum learning framework adapting NLLB-1.3B to realistic VSR phoneme errors across LRS2 and LRS3.
+* **Media Research Collaboration — NHK TV (*Butterfly Effect*)**
+  * Developed deep-learning German visual speech recognition models trained on German Parliament footage to transcribe silent, low-resolution archival footage under severe head-pose variation and occlusion.
+* **Master's Researcher — Micro-Expression Spotting**, *Kyushu Institute of Technology*
+  * Proposed **LGNMNet-RF**, combining Motion History Images (MHI), MobileNetV3 with MagFace loss, and Random Forest classification for subtle facial expression interval detection on CAS(ME)² and SAMM-LV.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Technical Skills
+* **Deep Learning & Architectures:** PyTorch, Multimodal Fusion, Conformers, Vision Transformers, ResNet, ST-GCN, Feature-wise Linear Modulation (FiLM), Hybrid CTC/Attention
+* **Language Models & Speech:** Encoder–Decoder LLMs (NLLB-1.3B, BART, Flan-T5), Curriculum Learning, ARPAbet G2P (NVIDIA NeMo, SoundChoice), Visual Speech Recognition (LRS2, LRS3, LRW)
+* **Computer Vision:** Facial Landmark & Head-Pose Estimation (MediaPipe, RetinaFace, 6DRepNet), Motion History Images (MHI), Optical Flow & Optical Strain, OpenCV, Scikit-learn
+* **Languages:** English, Bahasa Malaysia, Mandarin, Japanese
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Publications
+{% for category in site.publication_category %}
+  {% assign cat_posts = site.publications | where: "category", category[0] | sort: "date" | reverse %}
+  {% if cat_posts.size > 0 %}
+### {{ category[1].title }}
+<ul>
+{% for post in cat_posts %}
+  <li>
+    <strong><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></strong><br/>
+    <span class="cv-pub-citation">{{ post.citation }}</span>
+  </li>
+{% endfor %}
+</ul>
+  {% endif %}
+{% endfor %}
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Leadership, Awards & Community
+* **Kyutech Festival (KITFES)** — Top Sales Award (2024, 2025, 2026); managed multicultural cuisine stalls
+* **Kyutech Foreign Student Association (KITFSA)** — Representative (2023–2025)
+* **Cheers Club (Foreign Student Society)** — President (2023–2024)
+* **Fukuoka 25th StarCup Badminton Tournament** — D-Class Champion
+* **Community & Volunteer Service** — Kumamoto Disaster Relief Volunteer (2026), Iizuka Yamakasa Member (2026), Iizuka City Hall English & Japanese Speech Contest MC & Participant (2024), Kaho High School English Culture Presentation (2023–2024), Iizuka Foodbank Volunteer (2023), Fukuoka & Kitakyushu Catholic Church Youth

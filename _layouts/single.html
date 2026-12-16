@@ -45,6 +45,15 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'publications' and page.teaser %}
+          <figure class="pub-detail-figure">
+            <img src="{{ base_path }}/images/{{ page.teaser }}" alt="{{ page.title | escape }} architecture diagram" />
+            {% if page.teaser_caption %}
+              <figcaption>{{ page.teaser_caption }}</figcaption>
+            {% endif %}
+          </figure>
+        {% endif %}
+
         {{ content }}
 
         {% include /components/citations.html

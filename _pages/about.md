@@ -1,49 +1,117 @@
 ---
 permalink: /
-title: "Brief Introduction"
+title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a final-year PhD student at the **Kyushu Institute of Technology**, Japan. My current research focuses on **Visual Speech Recognition (VSR)**—commonly known as automated lip-reading—across **English, German and Mandarin**, exploring robust multimodal and curriculum-based architectures that decode spoken language purely from visual lip movements.
+{% include base_path %}
 
-## Research Background
+<p class="intro-lead">
+  I am a final-year Ph.D. candidate in the Graduate School of Computer Science and Systems Engineering at <strong>Kyushu Institute of Technology (Kyutech)</strong>, Japan. My research focuses on <strong>Visual Speech Recognition (VSR)</strong>—automated lip-reading across <strong>English, German, and Mandarin</strong>—designing pose-aware multimodal deep learning architectures and curriculum-adapted language models that decode spoken language purely from visual lip movements.
+</p>
 
-* **PhD Research — Visual Speech Recognition (Lip-Reading):**  
-  My doctoral work investigates automated lip-reading under real-world acoustic and visual challenges, including noisy environments, silent-speech interfaces, and head-pose variations. Specifically, I focus on bridging the gap between visual phonetic representations and natural language generation across **English and Mandarin**, developing pose-aware visual frontends and curriculum-driven sequence-to-sequence reconstruction frameworks to improve recognition accuracy and cross-domain generalization.
+<div class="skill-tags" aria-label="Core technical areas">
+  <span class="skill-tag">Visual Speech Recognition (VSR)</span>
+  <span class="skill-tag">Multimodal Deep Learning</span>
+  <span class="skill-tag">PyTorch</span>
+  <span class="skill-tag">Conformers &amp; Transformers</span>
+  <span class="skill-tag">LLM Reconstruction (NLLB)</span>
+  <span class="skill-tag">Head-Pose FiLM Modulation</span>
+  <span class="skill-tag">ST-GCN</span>
+  <span class="skill-tag">Micro-Expression Spotting</span>
+  <span class="skill-tag">EN · JA · ZH · MS</span>
+</div>
 
-* **Projects**  
-  Collaboration with NHK TV programme team - Butterfly Effect programme. Lip-reading applied to German language for Hitlers speech scenes. Difficulty increased due to no audio and low resolution videos. German parliament dataset is used to train the deep learning model and predict what is spoken during Hitler's speech. Another challenging task is that there is alot of occlussion due to changing head direction or blocked by another person.
+<div class="home-section-header">
+  <h2>Selected Publications</h2>
+  <a class="home-section-link" href="{{ base_path }}/publications/">View all {{ site.publications.size }} publications &rarr;</a>
+</div>
 
-* **Master's Research — Micro-Expression Spotting and Recognition:**  
-  Prior to my PhD, my master's research centered on subtle facial dynamics, specifically **micro-expression spotting and recognition**. This involved detecting and classifying brief, involuntary facial movements to understand concealed human emotions, building a strong foundation in fine-grained spatio-temporal facial feature extraction that directly informs my current work in visual speech processing.
+{% assign featured_pubs = site.publications | where: "featured", true | sort: "date" | reverse %}
+{% for post in featured_pubs %}
+{% include publication-card.html compact=true %}
+{% endfor %}
 
-## Beyond Research
+<div class="home-section-header">
+  <h2>Research &amp; Featured Projects</h2>
+</div>
 
-* **Sports & Hobbies:**  
-  Outside the lab, I am an avid **badminton** player. My current go-to all-around main racket is the **Yonex Arcsaber 11 Pro**, paired with the **Li-Ning Axforce 90 Tiger** as my dedicated singles racket.
-  Tournament Achievement: Fukuoka 25th StarCup D-class Champion
+<div class="info-card-grid">
+<div class="info-card">
+  <span class="info-card__eyebrow">Ph.D. Research</span>
+  <h3 class="info-card__title">Visual Speech Recognition (Automated Lip-Reading)</h3>
+  <p>My doctoral work tackles lip-reading under real-world visual and acoustic challenges—including silent-speech interfaces, noisy environments, and unconstrained non-frontal head poses across <strong>English, German, and Mandarin</strong>. I develop two-stage phoneme-centric frameworks combining spatiotemporal visual encoders, dense lip-landmark graphs (ST-GCN), head-pose-conditioned FiLM modulation, and progressive error curriculum training (PECT) for NLLB-based sentence reconstruction.</p>
+</div>
+<div class="info-card info-card--accent">
+  <span class="info-card__eyebrow">Media &amp; Industry Collaboration</span>
+  <h3 class="info-card__title">NHK TV Program Collaboration — <em>Butterfly Effect</em></h3>
+  <p>Collaborated with the <strong>NHK TV <em>Butterfly Effect</em></strong> production team to apply deep-learning visual speech recognition to silent historical German speech footage (Hitler's speech scenes). Trained models on German Parliament speech data to handle extreme real-world constraints including missing audio, low archival video resolution, large head-pose shifts, and frequent partial facial occlusion.</p>
+</div>
+<div class="info-card">
+  <span class="info-card__eyebrow">Master's Research</span>
+  <h3 class="info-card__title">Facial Micro- and Macro-Expression Spotting</h3>
+  <p>Prior to my Ph.D., I investigated detecting brief, involuntary facial micro-expressions (&lt;0.5s) in long video recordings to support non-verbal communication for ALS patients. I proposed <strong>LGNMNet-RF</strong>, leveraging Motion History Images (MHI), MobileNetV3 with MagFace loss, and Random Forest classification—building strong foundations in fine-grained facial spatio-temporal modeling.</p>
+</div>
+</div>
 
-* **Languages:**  
-  I speak four languages—**English**, **Bahasa Malaysia**, **Mandarin**, and **Japanese**—and hope to pick up **Korean** in the future.
+<div class="home-section-header">
+  <h2>Education</h2>
+  <a class="home-section-link" href="{{ base_path }}/cv/">Full CV &rarr;</a>
+</div>
 
-* **Music:**  
-  I enjoy listening to a mix of J-Pop/J-Rock and international pop-rock artists, including **RADWIMPS**, **Tani Yuuki**, **Coldplay**, and **OneRepublic**.
+<ul class="edu-list">
+  <li class="edu-item">
+    <span class="edu-item__degree">Ph.D. Candidate in Computer Science and Systems Engineering</span>
+    <span class="edu-item__school">Kyushu Institute of Technology (Kyutech), Fukuoka, Japan</span>
+  </li>
+  <li class="edu-item">
+    <span class="edu-item__degree">M.Eng. in Computer Science and Systems Engineering</span>
+    <span class="edu-item__school">Kyushu Institute of Technology (Kyutech), Fukuoka, Japan</span>
+  </li>
+  <li class="edu-item">
+    <span class="edu-item__degree">B.Eng. (Hons.) in Electronics Engineering (Robotics and Automation)</span>
+    <span class="edu-item__school">Multimedia University (MMU), Malaysia</span>
+  </li>
+</ul>
 
-* **Travel:**  
-  I enjoy exploring different cultures and have visited **Malaysia**, **Japan**, **Korea**, **Spain**, **China**, **Thailand**, and the **Philippines**.
+<div class="home-section-header">
+  <h2>Leadership &amp; Community</h2>
+</div>
 
-- **Extra-curricular**
-  - Cheers Club: Foreign Student Society (President, 2023–2024)
-  - Kyutech Festival (KITFES), 2023–2026: Managed food stalls selling multicultural cuisine (Top Sales Award, 2024, 2025 & 2026)
-  - Kyutech Foreign Student Association (KITFSA): Representative (2023–2025)
+<div class="info-card-grid info-card-grid--two">
+<div class="info-card">
+  <h3 class="info-card__title">Campus Leadership &amp; Awards</h3>
+  <ul>
+    <li><strong>Kyutech Festival (KITFES)</strong> (2023–2026): Managed multicultural food stalls — <strong>Top Sales Award (2024, 2025 &amp; 2026)</strong></li>
+    <li><strong>Kyutech Foreign Student Association (KITFSA)</strong>: Representative (2023–2025)</li>
+    <li><strong>Cheers Club (Foreign Student Society)</strong>: President (2023–2024)</li>
+  </ul>
+</div>
+<div class="info-card">
+  <h3 class="info-card__title">Volunteer &amp; Cultural Exchange</h3>
+  <ul>
+    <li>Kumamoto Disaster Relief Volunteer (2026) &amp; Iizuka Yamakasa Member (2026)</li>
+    <li>Iizuka City Hall English &amp; Japanese Speech Contest — MC &amp; Participant (2024)</li>
+    <li>Kaho High School English Culture Presentation (2023–2024) &amp; Iizuka Foodbank Volunteer (2023)</li>
+    <li>Fukuoka &amp; Kitakyushu Catholic Church Youth</li>
+  </ul>
+</div>
+</div>
 
-- **Volunteer**
-  - Fukuoka & Kitakyushu Catholic Church Youth
-  - Kumamoto Disaster Relief Volunteer (2026)
-  - Iizuka Yamakasa Member 2026
-  - Iizuka Foodbank Volunteer 2023
-  - Kaho Highschool English culture presentation 2023 & 2024
-  - Iizuka City Hall English and Japanese Speech contest MC and participant 2024
+<div class="home-section-header">
+  <h2>Beyond Research</h2>
+</div>
+
+<div class="info-card-grid info-card-grid--two">
+<div class="info-card">
+  <h3 class="info-card__title">Badminton</h3>
+  <p>Avid competitive player and <strong>Fukuoka 25th StarCup D-Class Champion</strong>. Go-to all-around racket: <strong>Yonex Arcsaber 11 Pro</strong>, paired with the <strong>Li-Ning Axforce 90 Tiger</strong> for singles.</p>
+</div>
+<div class="info-card">
+  <h3 class="info-card__title">Languages, Music &amp; Travel</h3>
+  <p>I speak <strong>English, Bahasa Malaysia, Mandarin, and Japanese</strong> (and hope to learn Korean next). I enjoy J-Pop/J-Rock and pop-rock (<strong>RADWIMPS</strong>, <strong>Tani Yuuki</strong>, <strong>Coldplay</strong>, <strong>OneRepublic</strong>) and have traveled across Malaysia, Japan, Korea, Spain, China, Thailand, and the Philippines.</p>
+</div>
+</div>

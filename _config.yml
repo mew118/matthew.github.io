@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Matthew's Homepage"
 title_separator          : "-"
 name                     : &name "Matthew Teng Kit Khinn"
-description              : &description "Matthews's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Matthew's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://mew118.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,10 +24,10 @@ repository               : "mew118/mew118.github.io"
 author:
   # Biographic information
   avatar           : "matthew.jpg"
-  name             : "Matthew Teng \n (マシュー テン)"
+  name             : "Matthew Teng (マシュー テン)"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate"
-  location         : "Fukuoka,Japan"
+  bio              : "PhD Candidate in Visual Speech Recognition & Multimodal AI"
+  location         : "Fukuoka, Japan"
   employer         : "Kyushu Institute of Technology"
   uri              : # URL
   email            : "matthewteng18@gmail.com" 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : Matthew Teng
+  linkedin         : # Replace with your LinkedIn URL handle (the part after linkedin.com/in/)
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -84,12 +84,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
   conferences:
     title: 'International Conferences & Symposia'
+  preprints:
+    title: 'Preprints & Under Review'
   domestic_conferences:
     title: 'Domestic Conferences'
 

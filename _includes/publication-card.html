@@ -1,0 +1,49 @@
+{% include base_path %}
+{% assign badge_class = "pub-badge--conference" %}
+{% if post.category == "manuscripts" %}{% assign badge_class = "pub-badge--journal" %}{% elsif post.category == "preprints" %}{% assign badge_class = "pub-badge--preprint" %}{% elsif post.category == "domestic_conferences" %}{% assign badge_class = "pub-badge--domestic" %}{% endif %}
+<article class="pub-card{% if include.compact %} pub-card--compact{% endif %}" itemscope itemtype="http://schema.org/ScholarlyArticle">
+{% if post.teaser and include.hide_thumb != true %}
+  <a class="pub-card__thumb" href="{{ base_path }}{{ post.url }}" aria-label="View architecture diagram for {{ post.title | escape }}">
+    <img src="{{ base_path }}/images/{{ post.teaser }}" alt="{{ post.title | escape }} architecture diagram" loading="lazy" />
+  </a>
+{% endif %}
+  <div class="pub-card__body">
+    <div class="pub-card__meta">
+{% if post.badge %}
+      <span class="pub-badge {{ badge_class }}">{{ post.badge }}</span>
+{% endif %}
+{% if post.highlight %}
+      <span class="pub-metric">{{ post.highlight }}</span>
+{% endif %}
+    </div>
+    <h3 class="pub-card__title" itemprop="headline"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a></h3>
+{% if post.authors %}
+    <p class="pub-card__authors">{{ post.authors }}</p>
+{% endif %}
+{% if post.venue %}
+    <p class="pub-card__venue"><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</p>
+{% endif %}
+{% if post.excerpt and include.compact != true %}
+    <p class="pub-card__excerpt" itemprop="description">{{ post.excerpt }}</p>
+{% endif %}
+    <div class="pub-card__actions">
+      <a class="pub-btn" href="{{ base_path }}{{ post.url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Details</a>
+{% if post.paperurl %}
+{% if post.paperurl contains "arxiv.org" %}
+      <a class="pub-btn pub-btn--primary" href="{{ post.paperurl }}" target="_blank" rel="noopener"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
+{% else %}
+      <a class="pub-btn pub-btn--primary" href="{{ post.paperurl }}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Paper</a>
+{% endif %}
+{% endif %}
+{% if post.slidesurl %}
+      <a class="pub-btn" href="{{ post.slidesurl }}" target="_blank" rel="noopener"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+{% endif %}
+    </div>
+{% if post.citation and include.compact != true %}
+    <details class="pub-cite-details">
+      <summary><i class="fas fa-quote-right" aria-hidden="true"></i> Cite</summary>
+      <div class="pub-cite-box">{{ post.citation }}</div>
+    </details>
+{% endif %}
+  </div>
+</article>

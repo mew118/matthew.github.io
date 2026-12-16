@@ -2,6 +2,12 @@
 title: "LGNMNet-RF: Micro-Expression Detection Using Motion History Images"
 collection: publications
 category: manuscripts
+featured: true
+badge: "MDPI Algorithms · 2024"
+highlight: "CAS(ME)²: 0.3019 · SAMM-LV: 0.3604 ME F1"
+authors: "<strong>Matthew Teng Kit Khinn</strong>, Haibo Zhang, Takeshi Saitoh"
+teaser: "publications/lgnmnet-rf.png"
+teaser_caption: "Overall architecture of LGNMNet-RF: XDoG-filtered MHI pre-processing, MobileNetV3 + MagFace feature extraction, Random Forest classification, and Savitzky–Golay / pair-merge post-processing."
 permalink: /publication/2024-11-01-lgnmnet-rf-micro-expression-detection
 excerpt: 'We propose LGNMNet-RF, a lightweight network combining Motion History Images and receptive field enhancements for facial micro-expression detection.'
 date: 2024-11-01

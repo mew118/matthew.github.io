@@ -1,7 +1,13 @@
 ---
 title: "Curriculum-Based Noise Adaptation for Phoneme-to-Text Reconstruction in Visual Speech Recognition"
 collection: publications
-category: manuscripts
+category: preprints
+featured: true
+badge: "arXiv Preprint · 2026"
+highlight: "LRS2: 22.0% · LRS3: 29.7% WER · 0× Inference Overhead"
+authors: "<strong>Matthew Kit Khinn Teng</strong>, Haibo Zhang, Takeshi Saitoh"
+teaser: "publications/pect-nllb.png"
+teaser_caption: "Overview of PECT: two-phase curriculum progressing from synthetic phoneme perturbations (Phase 1) to 5-fold out-of-fold LRS2+LRS3 pseudo-label adaptation (Phase 2) for NLLB-1.3B."
 permalink: /publication/2026-10-01-curriculum-noise-adaptation-phoneme-to-text-vsr
 excerpt: 'A progressive error curriculum training strategy for robust phoneme-to-text sequence reconstruction in visual speech recognition.'
 date: 2026-10-01
